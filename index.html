@@ -1,49 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dynamic Quiz Application</title>
-    <!-- Link external CSS file -->
-    <link rel="stylesheet" href="style.css">
+    <meta charset="utf-8">
+    <title>WEB-BASED INTERFACE DESIGN - LAB REPORTS</title>
 </head>
 <body>
 
-    <div class="quiz-container">
-        <!-- Header introducing the quiz -->
-        <header>
-            <h1>Web Design Quiz</h1>
-            <p>Answer each multiple-choice question before the timer runs out!</p>
-        </header>
+    <header>
+        <h1>WEB-BASED INTERFACE DESIGN - LAB REPORTS</h1>
+        <p>
+            <strong>NAME:</strong> MITHRAN A/L BALAKRISHNAN<br>
+            <strong>MATRIC NO:</strong> S80330<br>
+            <strong>LECTURER NAME:</strong> TS. DR. ILY AMALINA AHMAD SABRI (K3)<br>
+            <strong>COURSE NAME:</strong> WEB-BASED INTERFACE DESIGN<br>
+            <strong>COURSE CODE:</strong> CSF3133
+        </p>
+    </header>
 
-        <!-- Section displaying timer, questions, answer options, and navigation buttons -->
-        <section id="quiz-section">
-            <div class="timer-bar">
-                Time Left: <span id="timer">15</span>s
-            </div>
+    <hr>
 
-            <h2 id="question-text">Question will appear here</h2>
+    <nav>
+        <h2>Lab Exercises</h2>
+        <ol>
+            <li>
+                <a href="lab1_ExerA.html">Lab Exercise 1A</a>
+            </li>
+            <li>
+                <a href="lab1_ExerB.html">Lab Exercise 1B</a>
+            </li>
+            <li>
+                <a href="lab1.html">Wonderbuuk Lab 1</a>
+            </li>
+            <li>
+                <a href="lab2_ExerA.html">Lab Exercise 2A</a>
+            </li>
+            <li>
+                <a href="lab2_ExerB.html">Lab Exercise 2B</a>
+            </li>
+            <li>
+                <a href="lab2.html">Wonderbuuk Lab 2</a>
+            </li>
+            <li>
+                <a href="lab3_ExerA.html">Lab Exercise 3A</a>
+            </li>
+            <li>
+                <a href="lab3_ExerB.html">Lab Exercise 3B</a>
+            </li>
+            <li>
+                <a href="lab3.html">Wonderbuuk Lab 3</a>
+            </li>
+            <li>
+                <a href="lab4_ExerA.html">Lab Exercise 4A</a>
+            </li>
+            <li>
+                <a href="lab4_ExerB.html">Lab Exercise 4B</a>
+            </li>
+            <li>
+                <a href="lab4.html">Wonderbuuk Lab 4</a>
+            </li>
+            <li>
+                <a href="food.html">Lab Exercise 5A</a>
+            </li>
+            <li>
+                <a href="shop.html">Lab Exercise 5B</a>
+            </li>
+            <li>
+                <a href="umt.html">Wonderbuuk Lab 5</a>
+            </li>
+            <li>
+                <a href=".html">Lab Exercise 6A</a>
+            </li>
+            <li>
+                <a href=".html">Lab Exercise 6B</a>
+            </li>
+            <li>
+                <a href=".html">Wonderbuuk Lab 6</a>
+            </li>
+        </ol>
+    </nav>
 
-            <div id="options-container"></div>
-
-            <div class="controls">
-                <button id="submit-btn" onclick="checkAnswer()">Submit Answer</button>
-                <button id="next-btn" onclick="nextQuestion()" disabled>Next Question</button>
-            </div>
-        </section>
-
-        <!-- Section showing real-time feedback after each answer -->
-        <section id="feedback-section">
-            <p id="feedback"></p>
-        </section>
-
-        <!-- Footer displaying the user's score -->
-        <footer>
-            <p id="score-display">Score: 0</p>
-        </footer>
-    </div>
-
-    <!-- Link external JavaScript file -->
-    <script src="script.js"></script>
 </body>
 </html>
