@@ -1,111 +1,130 @@
-/* General Page Styling */
+/* General page layout and alignment */
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 16px;
-  color: #222222;
-  background-color: #f4f9f9;
-  margin: 0;
-  padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
 }
 
-/* Heading Text Decorations */
-h1 {
-  text-decoration: underline;
+/* Main quiz card container */
+.quiz-container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 550px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
 }
 
-h2 {
-  text-decoration: underline;
-  color: #005f73;
+/* Header styling */
+header {
+    background-color: #164e78;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
 }
 
-/* Navigation Bar Styling */
-nav ul {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-  background-color: #0a9396;
-  text-align: center;
+header h1 {
+    margin: 0 0 8px 0;
+    font-size: 24px;
 }
 
-nav ul li {
-  display: inline-block;
+header p {
+    margin: 0;
+    font-size: 14px;
 }
 
-nav ul li a {
-  display: block;
-  padding: 14px 20px;
-  text-decoration: none;
-  text-transform: uppercase;
+/* Quiz body section */
+#quiz-section {
+    padding: 20px 25px;
 }
 
-/* Interactive Link States (link -> visited -> hover -> active) */
-a:link {
-  color: #ffffff;
+.timer-bar {
+    text-align: right;
+    font-weight: bold;
+    color: #d9534f;
+    margin-bottom: 12px;
+    font-size: 16px;
 }
 
-a:visited {
-  color: #e9d8a6;
+#question-text {
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 15px;
 }
 
-a:hover {
-  color: #001219;
-  background-color: #94d2bd;
+/* Answer option styling */
+.option-item {
+    display: block;
+    background-color: #f8f9fa;
+    border: 1px solid #dce1e7;
+    border-radius: 5px;
+    padding: 10px 14px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: background-color 0.2s;
 }
 
-a:active {
-  color: #ae2012;
+.option-item:hover {
+    background-color: #e2ecf5;
 }
 
-/* Section Layout with Percentage Widths for Responsiveness */
-section {
-  width: 90%;
-  margin: 20px auto;
-  padding: 15px;
-  background-color: #ffffff;
-  border: 1px solid #cccccc;
+.option-item input {
+    margin-right: 10px;
 }
 
-/* ID Selectors */
-#destinations {
-  background-color: #ffffff;
+/* Navigation buttons */
+.controls {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
 }
 
-#video {
-  background-color: #eef6f7;
+button {
+    padding: 10px 18px;
+    background-color: #2980b9;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
 }
 
-/* Class Selectors for Destination Cards and Pricing */
-.card {
-  border: 1px solid #94d2bd;
-  background-color: #f8fcfc;
-  padding: 15px;
-  margin-bottom: 15px;
+button:hover:not(:disabled) {
+    background-color: #1c5980;
 }
 
-.old-price {
-  text-decoration: line-through;
-  color: #888888;
+button:disabled {
+    background-color: #b0c4de;
+    cursor: not-allowed;
 }
 
-.new-price {
-  font-weight: bold;
-  color: #ae2012;
+/* Feedback section */
+#feedback-section {
+    padding: 0 25px;
+    min-height: 24px;
 }
 
-.center {
-  text-align: center;
+#feedback {
+    font-weight: bold;
+    margin: 5px 0 15px 0;
 }
 
-/* Responsive Video */
-video {
-  max-width: 100%;
-  height: auto;
+/* Footer score styling */
+footer {
+    background-color: #f8f9fa;
+    border-top: 1px solid #dce1e7;
+    padding: 15px 25px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 16px;
 }
 
-/* Trip Form Styling */
-.trip-form {
-  background-color: #eef6f7;
-  padding: 20px;
-  border: 2px solid #0a9396;
-  width: 90%;
+footer p {
+    margin: 0;
 }
