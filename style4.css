@@ -1,0 +1,130 @@
+/* General page layout and alignment */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+}
+
+/* Main quiz card container */
+.quiz-container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 550px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* Header styling */
+header {
+    background-color: #164e78;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 8px 0;
+    font-size: 24px;
+}
+
+header p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Quiz body section */
+#quiz-section {
+    padding: 20px 25px;
+}
+
+.timer-bar {
+    text-align: right;
+    font-weight: bold;
+    color: #d9534f;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+#question-text {
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* Answer option styling */
+.option-item {
+    display: block;
+    background-color: #f8f9fa;
+    border: 1px solid #dce1e7;
+    border-radius: 5px;
+    padding: 10px 14px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.option-item:hover {
+    background-color: #e2ecf5;
+}
+
+.option-item input {
+    margin-right: 10px;
+}
+
+/* Navigation buttons */
+.controls {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 10px 18px;
+    background-color: #2980b9;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover:not(:disabled) {
+    background-color: #1c5980;
+}
+
+button:disabled {
+    background-color: #b0c4de;
+    cursor: not-allowed;
+}
+
+/* Feedback section */
+#feedback-section {
+    padding: 0 25px;
+    min-height: 24px;
+}
+
+#feedback {
+    font-weight: bold;
+    margin: 5px 0 15px 0;
+}
+
+/* Footer score styling */
+footer {
+    background-color: #f8f9fa;
+    border-top: 1px solid #dce1e7;
+    padding: 15px 25px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+footer p {
+    margin: 0;
+}
