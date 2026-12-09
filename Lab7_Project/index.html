@@ -1,1 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mithran Balakrishnan | Personal Portfolio</title>
+    <!-- Link to External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 3. Fixed Vertical Side Navigation -->
+    <nav class="sidenav">
+        <a href="#home">Home</a>
+        <a href="#profile">Profile</a>
+        <a href="#gallery">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
+    <!-- Main Page Content -->
+    <div class="main-content">
+        <!-- 1. Transparent Image Text (Hero Banner) -->
+        <header id="home" class="hero-banner">
+            <img src="hero.jpg" alt="Software Engineering Workspace">
+            <div class="hero-overlay">
+                <h1>Mithran Balakrishnan</h1>
+                <p>Software Engineering Undergraduate &bull; Web &amp; Game Developer</p>
+            </div>
+        </header>
+
+        <!-- 5. Profile Card -->
+        <section id="profile" class="section-box">
+            <h2>About Me</h2>
+            <div class="profile-card">
+                <img src="profile.jpg" alt="Mithran Balakrishnan" class="profile-img">
+                <h3>Mithran A/L Balakrishnan</h3>
+                <p class="role-title">B.Sc. Software Engineering Student | UMT</p>
+                <p class="bio-text">
+                    Passionate about front-end web design, Java object-oriented programming, and interactive 2D/3D game development.
+                </p>
+                <div class="social-icons">
+                    <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+                    <a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Automatic Slideshow -->
+        <section id="gallery" class="section-box">
+            <h2>Project Showcase</h2>
+            <div class="slideshow-container">
+                <div class="slide fade">
+                    <img src="slide1.jpg" alt="Web Design Project">
+                    <div class="slide-caption">Responsive Web Design &amp; UI Layouts</div>
+                </div>
+                <div class="slide fade">
+                    <img src="slide2.jpg" alt="2D Mobile Game Prototype">
+                    <div class="slide-caption">2D Mobile Game Development in Java</div>
+                </div>
+                <div class="slide fade">
+                    <img src="slide3.jpg" alt="3D Game Environment">
+                    <div class="slide-caption">3D Interactive Prototype in Unity</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Progress Bar (Technical Skill Levels) -->
+        <section id="skills" class="section-box">
+            <h2>Technical Skill Progress</h2>
+            <div class="skill-item">
+                <div class="skill-header">
+                    <span>HTML5 &amp; CSS3</span>
+                    <span>90%</span>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-fill" data-target="90">0%</div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-header">
+                    <span>JavaScript (DOM &amp; Events)</span>
+                    <span>80%</span>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-fill" data-target="80">0%</div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-header">
+                    <span>Java &amp; Relational Databases</span>
+                    <span>85%</span>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-fill" data-target="85">0%</div>
+                </div>
+            </div>
+            <button type="button" id="animate-skills-btn" class="action-btn">Replay Skill Progress</button>
+        </section>
+
+        <!-- 7. Collapsible Section (FAQs) -->
+        <section id="faq" class="section-box">
+            <h2>Frequently Asked Questions</h2>
+
+            <button type="button" class="collapsible">What technologies do you specialize in?</button>
+            <div class="collapsible-content">
+                <p>I focus on HTML, CSS, JavaScript, Java, SQL, and game development tools such as Android Studio and Unity.</p>
+            </div>
+
+            <button type="button" class="collapsible">Are you available for collaborative projects?</button>
+            <div class="collapsible-content">
+                <p>Yes, I am open to web development, UI/UX design, and software engineering collaborations.</p>
+            </div>
+
+            <button type="button" class="collapsible">How can I reach out to you?</button>
+            <div class="collapsible-content">
+                <p>Use the sign-up and inquiry form in the Contact section below, and I will respond promptly.</p>
+            </div>
+        </section>
+
+        <!-- 2. Form on Image -->
+        <section id="contact" class="form-image-section">
+            <div class="form-card">
+                <h2>Get In Touch</h2>
+                <form id="contact-form">
+                    <label for="visitor-name">Full Name</label>
+                    <input type="text" id="visitor-name" name="visitor-name" placeholder="Enter your name" required>
+
+                    <label for="visitor-email">Email Address</label>
+                    <input type="email" id="visitor-email" name="visitor-email" placeholder="Enter your email" required>
+
+                    <label for="visitor-topic">Inquiry Topic</label>
+                    <select id="visitor-topic" name="visitor-topic" required>
+                        <option value="">-- Choose a Topic --</option>
+                        <option value="Web Project">Web Development Project</option>
+                        <option value="Collaboration">Team Collaboration</option>
+                        <option value="General">General Question</option>
+                    </select>
+
+                    <button type="submit" class="action-btn full-width">Send Message</button>
+                </form>
+                <p id="form-feedback" class="feedback-text"></p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Link to External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
