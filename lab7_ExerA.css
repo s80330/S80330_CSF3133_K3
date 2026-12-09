@@ -1,0 +1,110 @@
+/* Smooth scrolling for anchor links */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Fixed Side Navigation */
+.sidenav {
+    height: 100%;
+    width: 160px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #2e7d32;
+    padding-top: 20px;
+}
+
+.sidenav a {
+    padding: 12px 16px;
+    text-decoration: none;
+    font-size: 16px;
+    color: white;
+    display: block;
+}
+
+/* Hover effect for side navigation links */
+.sidenav a:hover {
+    background-color: #1b5e20;
+}
+
+/* Offset main content so fixed sidebar does not cover it */
+.main-content {
+    margin-left: 160px;
+    padding: 15px;
+}
+
+/* Banner and Transparent Text Overlay */
+.banner {
+    position: relative;
+}
+
+.banner img {
+    width: 100%;
+    height: 300px;
+    object-fit: fill;
+}
+
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    padding: 10px 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* Automatic Slideshow */
+.slide {
+    display: none;
+}
+
+.slide img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Progress Bar and Percentage Text */
+.progress-container {
+    background: #e0e0e0;
+    height: 25px;
+    margin-bottom: 10px;
+}
+
+.progress-bar {
+    background: #4caf50;
+    height: 100%;
+    width: 0%;
+    color: white;
+    text-align: center;
+    line-height: 25px;
+    font-weight: bold;
+}
+
+/* Collapsible FAQ Section */
+.collapsible {
+    background-color: #ddd;
+    cursor: pointer;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+.collapsible:hover {
+    background-color: #ccc;
+}
+
+.content {
+    display: none;
+    padding: 10px;
+    background: #f1f1f1;
+}
