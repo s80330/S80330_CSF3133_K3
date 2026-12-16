@@ -1,0 +1,103 @@
+/* Custom Theme Variables Overriding Bootstrap Defaults */
+:root {
+  --bs-primary: #FF5722;
+  --bs-primary-rgb: 255, 87, 34;
+  --bs-body-font-family: 'Inter', Arial, sans-serif;
+}
+
+/* Typography Rules */
+h1, h2, h3, h4, h5, .navbar-brand {
+  font-family: 'Poppins', sans-serif;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* Navigation Bar Styling */
+.navbar-brand {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.navbar-dark .navbar-nav .nav-link.active {
+  color: #FF5722;
+  font-weight: 600;
+  border-bottom: 2px solid #FF5722;
+}
+
+/* Primary Button Theme Override */
+.btn-primary {
+  background-color: #FF5722;
+  border-color: #FF5722;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #e64a19;
+  border-color: #e64a19;
+}
+
+/* Hero Banner Header with Cover Background */
+.hero-header {
+  background-image: linear-gradient(135deg, rgba(49, 16, 107, 0.92), rgba(255, 87, 34, 0.85)), url("../assets/images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Section Headings */
+.section-heading {
+  display: inline-block;
+  border-bottom: 3px solid #FF5722;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+}
+
+/* Product Cards and Picture Areas */
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.product-img-area {
+  height: 160px;
+  width: 100%;
+}
+
+.gradient-1 {
+  background: linear-gradient(135deg, #a78bfa, #5b21b6);
+}
+
+.gradient-2 {
+  background: linear-gradient(135deg, #f59e0b, #7c2d12);
+}
+
+.gradient-3 {
+  background: linear-gradient(135deg, #60a5fa, #1e3a8a);
+}
+
+.price-tag {
+  color: #FF5722;
+  font-size: 1.1rem;
+}
+
+/* Contact Section */
+.contact-section {
+  background-color: #f8f9fa;
+}
+
+/* Footer Styling */
+footer {
+  background-color: #212529;
+  color: #ffffff;
+  text-align: center;
+  padding: 24px 20px;
+  border-top: 4px solid #FF5722;
+}
