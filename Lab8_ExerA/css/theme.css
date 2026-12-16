@@ -1,0 +1,161 @@
+/* Theme Variables Overriding Bootstrap Defaults */
+:root {
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+  --bs-body-color: #22333B;
+  --bs-body-font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+}
+
+/* Global Typography & Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--bs-body-color);
+  font-family: var(--bs-body-font-family);
+}
+
+h1, h2, h3, h4, .navbar-brand {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+p {
+  line-height: 1.65;
+}
+
+/* Brand Utility Backgrounds */
+.bg-brand-dark {
+  background-color: var(--brand-dark);
+}
+
+.bg-sand {
+  background-color: var(--brand-sand);
+}
+
+.bg-accent {
+  background-color: var(--brand-accent);
+}
+
+/* Branded Accent Button */
+.btn-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: #1a252b;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+  background-color: #e0a332;
+  border-color: #e0a332;
+  color: #1a252b;
+}
+
+/* Navigation Bar Links */
+.navbar-dark .navbar-nav .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-family: var(--bs-body-font-family);
+}
+
+.navbar-dark .navbar-nav .nav-link.active,
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: var(--brand-accent);
+}
+
+.navbar-dark .navbar-nav .nav-link.active {
+  border-bottom: 2px solid var(--brand-accent);
+}
+
+/* Hero Carousel Slides with background-size: cover */
+.hero-slide {
+  min-height: 480px;
+  background-size: cover;
+  background-position: center;
+  padding: 4rem 1rem;
+}
+
+.hero-slide-1 {
+  background-image: linear-gradient(135deg, #0E7490 0%, #0B3C49 100%);
+}
+
+.hero-slide-2 {
+  background-image: linear-gradient(135deg, #0B3C49 0%, #155E75 55%, #B45309 100%);
+}
+
+.hero-slide-3 {
+  background-image: linear-gradient(135deg, #164E63 0%, #0E7490 65%, #D97706 100%);
+}
+
+.hero-text-shadow {
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+/* Section Headings with Brand Accent Underline */
+.section-heading {
+  position: relative;
+  display: inline-block;
+  color: var(--brand-dark);
+  padding-bottom: 10px;
+}
+
+.section-heading::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 56px;
+  height: 3px;
+  background-color: var(--brand-accent);
+}
+
+.centered-heading::after {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Room Cards */
+.room-card {
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(11, 60, 73, 0.14);
+}
+
+.featured-room {
+  border: 2px solid var(--bs-primary);
+}
+
+.room-img-area {
+  height: 170px;
+  width: 100%;
+}
+
+.room-grad-1 {
+  background: linear-gradient(135deg, #7DD3FC, #0E7490);
+}
+
+.room-grad-2 {
+  background: linear-gradient(135deg, #F2B544, #0E7490);
+}
+
+.room-grad-3 {
+  background: linear-gradient(135deg, #BAE6FD, #0B3C49);
+}
+
+/* Footer Links */
+.footer-link {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: var(--brand-accent);
+  text-decoration: underline;
+}
