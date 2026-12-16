@@ -1,0 +1,158 @@
+/* ==========================================================================
+   FutureTech Solutions — Customized Bootstrap 5 Theme
+   Brand Palette: Deep Navy (#0B132B), Slate Indigo (#1C2541), Cyan (#00B4D8)
+   ========================================================================== */
+
+:root {
+  --bs-primary: #00B4D8;
+  --bs-primary-rgb: 0, 180, 216;
+  --ft-navy: #0B132B;
+  --ft-slate: #1C2541;
+  --ft-cyan: #00B4D8;
+  --ft-cyan-dark: #0096C7;
+  --ft-light-bg: #F4F7FB;
+  --bs-body-font-family: 'Inter', Arial, sans-serif;
+}
+
+/* Typography & Base Layout */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--bs-body-font-family);
+  color: #1E293B;
+  background-color: #FFFFFF;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+p {
+  line-height: 1.65;
+}
+
+/* Navigation Bar Customization */
+.navbar-ft {
+  background-color: var(--ft-navy);
+  border-bottom: 2px solid rgba(0, 180, 216, 0.25);
+}
+
+.navbar-ft .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.navbar-ft .nav-link:hover,
+.navbar-ft .nav-link.active {
+  color: var(--ft-cyan);
+}
+
+.navbar-ft .nav-link.active {
+  border-bottom: 2px solid var(--ft-cyan);
+}
+
+/* Custom Branded Buttons */
+.btn-ft-primary {
+  background-color: var(--ft-cyan);
+  border-color: var(--ft-cyan);
+  color: #0B132B;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-ft-primary:hover,
+.btn-ft-primary:focus {
+  background-color: var(--ft-cyan-dark);
+  border-color: var(--ft-cyan-dark);
+  color: #FFFFFF;
+}
+
+.btn-ft-outline {
+  border: 2px solid var(--ft-cyan);
+  color: var(--ft-cyan);
+  font-weight: 600;
+}
+
+.btn-ft-outline:hover {
+  background-color: var(--ft-cyan);
+  color: #0B132B;
+}
+
+/* Hero & Page Banners */
+.hero-ft {
+  background: linear-gradient(135deg, #0B132B 0%, #1C2541 60%, #005F73 100%);
+  background-size: cover;
+  color: #FFFFFF;
+}
+
+.page-header-ft {
+  background: linear-gradient(120deg, #0B132B 0%, #1C2541 100%);
+  color: #FFFFFF;
+  border-bottom: 4px solid var(--ft-cyan);
+}
+
+/* Section Helpers & Cards */
+.bg-ft-light {
+  background-color: var(--ft-light-bg);
+}
+
+.section-title {
+  position: relative;
+  display: inline-block;
+  color: var(--ft-navy);
+  padding-bottom: 10px;
+}
+
+.section-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 55px;
+  height: 3px;
+  background-color: var(--ft-cyan);
+}
+
+.ft-card {
+  border: 1px solid rgba(11, 19, 43, 0.08);
+  border-radius: 12px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.ft-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(11, 19, 43, 0.12);
+}
+
+.icon-badge {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background-color: rgba(0, 180, 216, 0.14);
+  color: var(--ft-cyan-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+/* Footer */
+.footer-ft {
+  background-color: var(--ft-navy);
+  color: rgba(255, 255, 255, 0.85);
+  border-top: 4px solid var(--ft-cyan);
+}
+
+.footer-ft a {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+}
+
+.footer-ft a:hover {
+  color: var(--ft-cyan);
+  text-decoration: underline;
+}

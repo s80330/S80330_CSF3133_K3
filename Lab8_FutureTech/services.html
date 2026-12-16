@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FutureTech Solutions | Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/zephyr/bootstrap.min.css">
+  <link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+
+  <!-- Responsive Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-ft sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+        <svg width="30" height="30" viewBox="0 0 32 32" role="img" aria-label="FutureTech Solutions logo">
+          <rect width="32" height="32" rx="8" fill="#00B4D8"/>
+          <path d="M9 10 H23 V13.5 H13 V15.5 H20 V19 H13 V23 H9 Z" fill="#0B132B"/>
+          <circle cx="22" cy="21" r="2.5" fill="#0B132B"/>
+        </svg>
+        <span>FutureTech <span class="text-info">Solutions</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#ftNavbar" aria-controls="ftNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="ftNavbar">
+        <ul class="navbar-nav ms-auto gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header-ft py-5">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Our IT Consulting Services</h1>
+      <p class="lead mb-0 opacity-75">Tailored technology packages designed to scale with your business.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="py-5">
+      <div class="container">
+        <!-- Interactive Category Filter Buttons -->
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+          <h2 class="section-title mb-0">Solutions Catalog</h2>
+          <div class="btn-group" role="group" aria-label="Filter consulting services">
+            <button type="button" class="btn btn-ft-primary filter-btn" data-filter="all">All Services</button>
+            <button type="button" class="btn btn-outline-secondary filter-btn" data-filter="cloud">Cloud &amp; DevOps</button>
+            <button type="button" class="btn btn-outline-secondary filter-btn" data-filter="security">Cybersecurity</button>
+            <button type="button" class="btn btn-outline-secondary filter-btn" data-filter="software">Custom Software</button>
+          </div>
+        </div>
+
+        <!-- Services Grid -->
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+          <!-- Service 1 -->
+          <div class="col service-item" data-category="cloud">
+            <div class="card h-100 ft-card p-3">
+              <div class="card-body d-flex flex-column">
+                <span class="badge bg-info text-dark align-self-start mb-2">Cloud &amp; DevOps</span>
+                <h3 class="h5 fw-bold">Cloud Migration &amp; Architecture</h3>
+                <p class="card-text text-muted">Move legacy on-premise servers to secure, auto-scaling AWS or Azure cloud infrastructure with zero downtime.</p>
+                <div class="mt-auto pt-3 d-flex justify-content-between align-items-center">
+                  <span class="fw-bold text-dark">From RM 3,500</span>
+                  <button type="button" class="btn btn-sm btn-ft-primary" data-bs-toggle="modal" data-bs-target="#serviceModal" data-title="Cloud Migration & Architecture" data-summary="Includes full infrastructure audit, cloud cost optimization plan, automated CI/CD deployment pipeline, and 30 days of post-migration support." data-rate="Starting from RM 3,500 / project">View Scope</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="col service-item" data-category="security">
+            <div class="card h-100 ft-card p-3">
+              <div class="card-body d-flex flex-column">
+                <span class="badge bg-warning text-dark align-self-start mb-2">Cybersecurity</span>
+                <h3 class="h5 fw-bold">Security Audit &amp; Penetration Testing</h3>
+                <p class="card-text text-muted">Comprehensive vulnerability assessment for web applications, APIs, and internal company networks.</p>
+                <div class="mt-auto pt-3 d-flex justify-content-between align-items-center">
+                  <span class="fw-bold text-dark">From RM 2,800</span>
+                  <button type="button" class="btn btn-sm btn-ft-primary" data-bs-toggle="modal" data-bs-target="#serviceModal" data-title="Security Audit & Penetration Testing" data-summary="Covers OWASP Top 10 testing, firewall and SSL review, detailed executive remediation report, and verification re-testing." data-rate="Starting from RM 2,800 / audit">View Scope</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="col service-item" data-category="software">
+            <div class="card h-100 ft-card p-3">
+              <div class="card-body d-flex flex-column">
+                <span class="badge bg-primary align-self-start mb-2">Custom Software</span>
+                <h3 class="h5 fw-bold">Enterprise Web &amp; Portal Development</h3>
+                <p class="card-text text-muted">Responsive customer portals, inventory dashboards, and API integrations built on modern frameworks.</p>
+                <div class="mt-auto pt-3 d-flex justify-content-between align-items-center">
+                  <span class="fw-bold text-dark">From RM 4,200</span>
+                  <button type="button" class="btn btn-sm btn-ft-primary" data-bs-toggle="modal" data-bs-target="#serviceModal" data-title="Enterprise Web & Portal Development" data-summary="End-to-end UI/UX wireframing, database design, responsive web engineering, role-based authentication, and staff training." data-rate="Starting from RM 4,200 / system">View Scope</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="col service-item" data-category="cloud">
+            <div class="card h-100 ft-card p-3">
+              <div class="card-body d-flex flex-column">
+                <span class="badge bg-info text-dark align-self-start mb-2">Cloud &amp; DevOps</span>
+                <h3 class="h5 fw-bold">Managed IT Support &amp; Monitoring</h3>
+                <p class="card-text text-muted">24/7 uptime monitoring, automated backups, and monthly system health reporting for peace of mind.</p>
+                <div class="mt-auto pt-3 d-flex justify-content-between align-items-center">
+                  <span class="fw-bold text-dark">RM 1,200 / month</span>
+                  <button type="button" class="btn btn-sm btn-ft-primary" data-bs-toggle="modal" data-bs-target="#serviceModal" data-title="Managed IT Support & Monitoring" data-summary="Includes real-time server alerts, daily off-site backups, security patch management, and priority helpdesk response." data-rate="RM 1,200 / month retainer">View Scope</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="col service-item" data-category="software">
+            <div class="card h-100 ft-card p-3">
+              <div class="card-body d-flex flex-column">
+                <span class="badge bg-primary align-self-start mb-2">Custom Software</span>
+                <h3 class="h5 fw-bold">Business Intelligence &amp; Data Analytics</h3>
+                <p class="card-text text-muted">Transform raw sales and operational spreadsheets into real-time executive KPI dashboards.</p>
+                <div class="mt-auto pt-3 d-flex justify-content-between align-items-center">
+                  <span class="fw-bold text-dark">From RM 3,000</span>
+                  <button type="button" class="btn btn-sm btn-ft-primary" data-bs-toggle="modal" data-bs-target="#serviceModal" data-title="Business Intelligence & Data Analytics" data-summary="Data cleaning pipelines, SQL warehouse setup, interactive Power BI / web dashboards, and automated weekly reporting." data-rate="Starting from RM 3,000 / package">View Scope</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 6 -->
+          <div class="col service-item" data-category="security">
+            <div class="card h-100 ft-card p-3">
+              <div class="card-body d-flex flex-column">
+                <span class="badge bg-warning text-dark align-self-start mb-2">Cybersecurity</span>
+                <h3 class="h5 fw-bold">PDPA &amp; Data Governance Advisory</h3>
+                <p class="card-text text-muted">Align your customer data storage and access policies with Malaysian PDPA compliance standards.</p>
+                <div class="mt-auto pt-3 d-flex justify-content-between align-items-center">
+                  <span class="fw-bold text-dark">From RM 2,200</span>
+                  <button type="button" class="btn btn-sm btn-ft-primary" data-bs-toggle="modal" data-bs-target="#serviceModal" data-title="PDPA & Data Governance Advisory" data-summary="Data flow mapping, encryption policy implementation, staff privacy SOPs, and compliance documentation." data-rate="Starting from RM 2,200 / consultation">View Scope</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Service Detail Modal -->
+  <div class="modal fade" id="serviceModal" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="modalServiceTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header" style="background-color: #0B132B; color: #FFFFFF;">
+          <h3 class="modal-title h5" id="modalServiceTitle">Service Details</h3>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p id="modalServiceSummary" class="mb-3"></p>
+          <p class="fw-bold text-info mb-0" id="modalServiceRate"></p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+          <a href="contact.html" class="btn btn-ft-primary">Book This Service</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer-ft py-4">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="mb-0 small">&copy; <span id="footerYear">2026</span> FutureTech Solutions Sdn. Bhd. All rights reserved.</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end small">
+          <a href="index.html" class="me-3">Home</a>
+          <a href="about.html" class="me-3">About</a>
+          <a href="services.html" class="me-3">Services</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
